@@ -5,6 +5,8 @@ package q1;
 
 
 public class SmartLight extends Device {
+    public void turnOn() { }
+    public void turnOff() { }
 
     // TODO:
     // 1. Apply ISP:
